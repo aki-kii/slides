@@ -191,7 +191,8 @@ CDKのソースコードを深く検証するコマンド
 </div>
 <div style="flex: 1;">
 <ul class="pane-list">
-<li>オフライン検証とオンライン検証を行う</li>
+<li>オフライン検証: synthしたテンプレートをvalidationプラグインで検証する。デフォルトで包括的な検証が行われ、cdk-nag (V3) や自作プラグインでも検証できる</li>
+<li>オンライン検証: change setsを作って、CloudFormationのデプロイ前検証を行う</li>
 <li>検証に失敗すると exit code 1 で落ちる</li>
 </ul>
 </div>
