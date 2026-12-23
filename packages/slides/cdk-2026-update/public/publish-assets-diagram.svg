@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="552" viewBox="0 0 920 552" font-family="'Noto Sans JP','Hiragino Sans',sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#2c3e4f"/></marker></defs>
+<rect x="2" y="2" width="916" height="548" rx="16" fill="#f5f7f8" stroke="#c9d0d6" stroke-width="2.5"/>
+<text x="22" y="42" font-size="28" fill="#2c3e4f" font-weight="700" font-family="'Fira Code','Menlo',monospace">cdk deploy</text>
+<rect x="12" y="54" width="460" height="486" rx="16" fill="#fff" stroke="#c9d0d6" stroke-width="2.5"/>
+<rect x="482" y="54" width="240" height="486" rx="16" fill="#fff" stroke="#c9d0d6" stroke-width="2.5"/>
+<rect x="732" y="54" width="176" height="486" rx="16" fill="#fff" stroke="#c9d0d6" stroke-width="2.5"/>
+<text x="30" y="93" font-size="27" fill="#2c3e4f" font-weight="700" font-family="'Fira Code','Menlo',monospace">synth</text>
+<text x="500" y="93" font-size="27" fill="#2c3e4f" font-weight="700" font-family="'Fira Code','Menlo',monospace">publish</text>
+<text x="748" y="93" font-size="27" fill="#2c3e4f" font-weight="700" font-family="'Fira Code','Menlo',monospace">deploy</text>
+<text x="30" y="124" font-size="18" fill="#66707a">ソースコードからアセットを合成する</text>
+<text x="500" y="124" font-size="18" fill="#66707a">アセットを</text>
+<text x="500" y="148" font-size="18" fill="#66707a">AWSにアップロードする</text>
+<text x="748" y="124" font-size="18" fill="#66707a">AWSリソースを</text>
+<text x="748" y="148" font-size="18" fill="#66707a">デプロイする</text>
+<g transform="translate(48,262) scale(1.45)" fill="none" stroke="#2c3e4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2H25L35 12V46H5Z M25 2V12H35"/>
+<path d="M15 23L10 29L15 35 M25 23L30 29L25 35 M22 21L18 37"/>
+</g>
+<text x="75" y="358" font-size="20" fill="#2c3e4f" font-weight="700" text-anchor="middle">ソースコード</text>
+<path d="M118 297H196" fill="none" stroke="#2c3e4f" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="157" y="282" font-size="19" fill="#66707a" text-anchor="middle">合成</text>
+<rect x="200" y="160" width="262" height="368" rx="18" fill="#e7f4ef" stroke="#15846a" stroke-width="3"/>
+<text x="214" y="190" font-size="23" fill="#15846a" font-weight="700">アセット</text>
+<rect x="210" y="201" width="242" height="208" rx="12" fill="#fff" stroke="#c9d0d6" stroke-width="2.5"/>
+<g fill="none" stroke="#d6246e" stroke-width="3"><rect x="218" y="214" width="34" height="42" rx="3"/><rect x="224" y="221" width="6" height="5" stroke-width="2"/><path d="M234 223.5H246"/><rect x="224" y="232" width="6" height="5" stroke-width="2"/><path d="M234 234.5H246"/><rect x="224" y="243" width="6" height="5" stroke-width="2"/><path d="M234 245.5H246"/></g>
+<g transform="translate(218,269) scale(0.925)" fill="none" stroke="#2c3e4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2H25L35 12V46H5Z M25 2V12H35"/>
+<path d="M15 23L10 29L15 35 M25 23L30 29L25 35 M22 21L18 37"/>
+</g>
+<g transform="translate(218,325) scale(0.925)" fill="none" stroke="#2c3e4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2H25L35 12V46H5Z M25 2V12H35"/>
+<path d="M12 21H28 M12 29H28 M12 37H23"/>
+</g>
+<text x="261" y="229" font-size="20" fill="#2c3e4f" font-weight="700">CloudFormation</text>
+<text x="261" y="252" font-size="20" fill="#2c3e4f" font-weight="700">テンプレート</text>
+<text x="261" y="285" font-size="20" fill="#2c3e4f" font-weight="700">Lambdaの</text>
+<text x="261" y="308" font-size="20" fill="#2c3e4f" font-weight="700">ソースコード</text>
+<text x="261" y="341" font-size="20" fill="#2c3e4f" font-weight="700">S3に配信する</text>
+<text x="261" y="364" font-size="20" fill="#2c3e4f" font-weight="700">静的ファイル</text>
+<text x="261" y="394" font-size="18" fill="#66707a">など…</text>
+<rect x="210" y="418" width="242" height="100" rx="12" fill="#fff" stroke="#c9d0d6" stroke-width="2.5"/>
+<g fill="#2496ed"><rect x="223" y="461" width="6" height="6"/><rect x="230" y="461" width="6" height="6"/><rect x="237" y="461" width="6" height="6"/><rect x="244" y="461" width="6" height="6"/><rect x="230" y="454" width="6" height="6"/><rect x="237" y="454" width="6" height="6"/><rect x="244" y="454" width="6" height="6"/><rect x="244" y="447" width="6" height="6"/><path d="M218 469H253C253 463 257 460 261 462C261 465 263 466 266 466C264 471 261 473 257 473C253 485 243 489 235 488C224 487 219 480 218 469Z"/></g>
+<text x="274" y="447" font-size="21" fill="#2c3e4f" font-weight="700">Dockerfile</text>
+<text x="274" y="477" font-size="17" fill="#66707a">LambdaやECSで使う</text>
+<text x="274" y="501" font-size="17" fill="#66707a">コンテナイメージ</text>
+<path d="M452 291H618" fill="none" stroke="#2c3e4f" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="545" y="277" font-size="18" fill="#66707a" text-anchor="middle">アップロード</text>
+<text x="660" y="238" font-size="20" fill="#2c3e4f" font-weight="700" text-anchor="middle">S3バケット</text>
+<g transform="translate(624,255) scale(0.9)"><rect width="80" height="80" fill="#7AA116"/><path transform="translate(13,12)" d="M47.836,30.893 L48.22,28.189 C51.761,30.31 51.807,31.186 51.8060132,31.21 C51.8,31.215 51.196,31.719 47.836,30.893 L47.836,30.893 Z M45.893,30.353 C39.773,28.501 31.25,24.591 27.801,22.961 C27.801,22.947 27.805,22.934 27.805,22.92 C27.805,21.595 26.727,20.517 25.401,20.517 C24.077,20.517 22.999,21.595 22.999,22.92 C22.999,24.245 24.077,25.323 25.401,25.323 C25.983,25.323 26.511,25.106 26.928,24.761 C30.986,26.682 39.443,30.535 45.608,32.355 L43.17,49.561 C43.163,49.608 43.16,49.655 43.16,49.702 C43.16,51.217 36.453,54 25.494,54 C14.419,54 7.641,51.217 7.641,49.702 C7.641,49.656 7.638,49.611 7.632,49.566 L2.538,12.359 C6.947,15.394 16.43,17 25.5,17 C34.556,17 44.023,15.4 48.441,12.374 L45.893,30.353 Z M2,8.478 C2.072,7.162 9.634,2 25.5,2 C41.364,2 48.927,7.161 49,8.478 L49,8.927 C48.13,11.878 38.33,15 25.5,15 C12.648,15 2.843,11.868 2,8.913 L2,8.478 Z M51,8.5 C51,5.035 41.066,0 25.5,0 C9.934,0 0,5.035 0,8.5 L0.094,9.254 L5.642,49.778 C5.775,54.31 17.861,56 25.494,56 C34.966,56 45.029,53.822 45.159,49.781 L47.555,32.884 C48.888,33.203 49.985,33.366 50.866,33.366 C52.049,33.366 52.849,33.077 53.334,32.499 C53.732,32.025 53.884,31.451 53.77,30.84 C53.511,29.456 51.868,27.964 48.522,26.055 L50.898,9.293 L51,8.5 Z" fill="#fff"/></g>
+<path d="M452 468H618" fill="none" stroke="#2c3e4f" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="545" y="454" font-size="18" fill="#66707a" text-anchor="middle">ビルド＆</text>
+<text x="545" y="492" font-size="18" fill="#66707a" text-anchor="middle">アップロード</text>
+<g transform="translate(624,432) scale(0.9)"><rect width="80" height="80" fill="#ED7100"/><path d="M38.7880741,37.5776945 C38.2933845,37.8655125 37.9855777,38.4000317 37.9855777,38.973662 L37.9855777,66.7195186 L16.9987459,54.9841655 L16.9987459,27.7076428 L40.5569643,14.0588515 L61.484833,24.4283226 L38.7880741,37.5776945 Z M63.9203049,24.4022485 C63.9203049,23.8276153 63.6134974,23.2920933 63.0598448,22.9751927 L41.3464689,12.2146099 C40.8507799,11.9287976 40.2351662,11.9277948 39.7404766,12.2156128 L15.8024965,26.0840283 C15.3078069,26.3718463 15,26.9063655 15,27.4799958 L15,55.2158239 C15,55.7894542 15.3078069,56.3239734 15.8174871,56.6198142 L37.573836,68.7853901 C37.8216805,68.9287976 38.1005056,69 38.3783312,69 C38.6551575,69 38.9339826,68.9287976 39.1808277,68.7853901 C39.6765167,68.4985749 39.9843236,67.9640557 39.9843236,67.3894226 L39.9843236,39.201309 L63.1178084,25.798216 C63.6134974,25.5114008 63.9203049,24.9768817 63.9203049,24.4022485 L63.9203049,24.4022485 Z M63.9692742,55.0473451 L44.9811883,66.6613533 L44.9811883,56.2617967 L54.881976,49.872638 L54.9499334,49.424364 C54.9679221,49.3070305 54.9749177,49.3070305 54.9749177,48.7664942 L55.0058983,36.3602344 L64.0002547,31.1484218 L63.9692742,55.0473451 Z M65.1965042,29.0715191 C64.6998158,28.7816953 64.0842021,28.7826982 63.5885131,29.0715191 L54.0135209,34.6182835 C53.713709,34.7817481 53.0081517,35.1658398 53.0081517,35.9580914 L52.9761718,48.7173546 L43.8508975,54.606091 C43.3062392,54.9310145 42.9824424,55.4454766 42.9824424,55.9890214 L42.9824424,67.3081917 C42.9824424,67.8748021 43.2872511,68.3912699 43.7979307,68.6871107 C44.0647633,68.8405468 44.361577,68.9187691 44.6573914,68.9187691 C44.948209,68.9187691 45.2390265,68.8445582 45.5018616,68.692125 L65.1675223,56.6639396 C65.6622119,56.3761216 65.9680201,55.8416024 65.9680201,55.2709807 L66,30.4664837 C66,29.8928534 65.6921931,29.3583342 65.1965042,29.0715191 L65.1965042,29.0715191 Z" fill="#fff"/></g>
+<text x="642" y="526" font-size="20" fill="#2c3e4f" font-weight="700" text-anchor="middle">ECRリポジトリ</text>
+<path d="M696 468H710V291" fill="none" stroke="#2c3e4f" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M696 291H767" fill="none" stroke="#2c3e4f" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<g transform="translate(772,243) scale(1.2)"><rect width="80" height="80" fill="#E7157B"/><path d="M53 39.9632 58 39.9632 58 37.9601 53 37.9601 53 39.9632ZM28 51.9816 33 51.9816 33 49.9785 28 49.9785 28 51.9816ZM18 51.9816 25 51.9816 25 49.9785 18 49.9785 18 51.9816ZM18 45.9724 30 45.9724 30 43.9693 18 43.9693 18 45.9724ZM18 33.954 27 33.954 27 31.9509 18 31.9509 18 33.954ZM18 39.9632 51 39.9632 51 37.9601 18 37.9601 18 39.9632ZM37 61.9969 14 61.9969 14 27.9448 37 27.9448 37 35.9571 39 35.9571 39 26.9433C39 26.3904 38.552 25.9417 38 25.9417L13 25.9417C12.447 25.9417 12 26.3904 12 26.9433L12 62.9985C12 63.5513 12.447 64 13 64L38 64C38.552 64 39 63.5513 39 62.9985L39 42.9678 37 42.9678 37 61.9969ZM68 36.9586C68 43.4305 62.173 45.682 59.092 45.9684L43 45.9724 43 43.9693 59 43.9693C59.195 43.9463 66 43.2122 66 36.9586 66 31.2639 60.863 30.1081 59.834 29.9339 59.321 29.8467 58.96 29.382 59.004 28.8632 59.005 28.8442 59.007 28.8262 59.009 28.8081 58.954 25.5902 56.981 24.5847 56.126 24.3002 54.53 23.7694 52.751 24.2772 51.81 25.5391 51.591 25.8356 51.229 25.9868 50.861 25.9307 50.497 25.8756 50.192 25.6253 50.068 25.2767 49.447 23.5361 48.546 22.4083 47.293 21.1534 44.159 18.0386 39.905 17.1783 35.925 18.8529 33.837 19.7332 32.012 21.7283 30.922 24.3273L29.078 23.5501C30.37 20.4744 32.584 18.0887 35.15 17.0071 39.905 15.005 44.971 16.0256 48.704 19.7342 49.774 20.8069 50.66 21.8515 51.35 23.2035 52.843 22.0979 54.857 21.7673 56.757 22.3993 59.189 23.2086 60.727 25.3208 60.975 28.1291 64.381 28.9884 68 31.7116 68 36.9586L68 36.9586Z" fill="#fff"/></g>
+<text x="820" y="371" font-size="18" fill="#2c3e4f" font-weight="700" text-anchor="middle">CloudFormation</text>
+</svg>
