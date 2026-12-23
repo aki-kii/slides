@@ -118,7 +118,7 @@ layout: default
 
 # $ cdk publish-assets <span class="unstable-tag">unstable</span>
 
-<p style="margin-bottom: 2px;">CDKデプロイ用のアセットをあらかじめAWSにアップロードするコマンド</p>
+<p style="margin-bottom: 2px;">CDKデプロイ用アセットをあらかじめAWSにアップロードするコマンド</p>
 
 <div style="display: flex; gap: 28px; align-items: flex-start; margin-top: 0;">
 <div style="width: 56%; flex: none;">
