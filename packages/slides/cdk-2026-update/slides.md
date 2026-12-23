@@ -187,7 +187,7 @@ CDKのソースコードを深く検証するコマンド
 
 <div style="display: flex; gap: 28px; align-items: flex-start; margin-top: 4px;">
 <div style="width: 43%; flex: none;">
-<img src="/validate-diagram.png" style="width: 100%; display: block;" />
+<img src="/validate-diagram-v2.png" style="width: 100%; display: block;" />
 </div>
 <div style="flex: 1;">
 <ul class="pane-list">
